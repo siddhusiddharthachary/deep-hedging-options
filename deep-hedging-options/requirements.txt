@@ -1,0 +1,9 @@
+streamlit>=1.40
+numpy
+pandas
+scipy
+matplotlib
+torch>=2.4
+yfinance
+jupyter
+pytest
